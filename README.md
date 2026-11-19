@@ -1,4 +1,4 @@
-# My Frontend Learning Journey 🦥
+# My Front-end Learning Journey 🦥
 
 Hi! I'm a Chemical Engineering graduate with a background in Biotechnology, currently learning frontend development.
 
