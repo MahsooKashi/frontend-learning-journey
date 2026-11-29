@@ -70,3 +70,23 @@ function worstStudent(students) {
 console.log(worstStudent(classStudents));                          // "Ali"
 console.log(worstStudent([]));                                     // "No Score"
 console.log(worstStudent([{ name: "Neda", grades: [] }]));         // "No Score"
+
+function describeStudent(student, name) {
+    for (const s of student) {
+        if (s.name === name) {
+            const avg = average(s.grades);
+
+            if (avg === null) {
+                return s.name + ": No Score";
+            }
+
+            return s.name + ": " + avg;
+        }
+    }
+
+    return "Not Available";
+}
+
+console.log(describeStudent(classStudents, "Neda")) // Neda: No Score
+console.log(describeStudent(classStudents, "Ali")) // Ali: 9.666666666666666
+console.log(describeStudent(classStudents, "Pari")) // Not Available
