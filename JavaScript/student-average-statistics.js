@@ -87,6 +87,6 @@ function describeStudent(student, name) {
     return "Not Available";
 }
 
-console.log(describeStudent(classStudents, "Neda")) // Neda: No Score
-console.log(describeStudent(classStudents, "Ali")) // Ali: 9.666666666666666
-console.log(describeStudent(classStudents, "Pari")) // Not Available
+console.log(describeStudent(classStudents, "Neda")); // Neda: No Score
+console.log(describeStudent(classStudents, "Ali")); // Ali: 9.666666666666666
+console.log(describeStudent(classStudents, "Pari")); // Not Available
